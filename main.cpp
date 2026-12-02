@@ -2,7 +2,7 @@
 #include <string>
 
 #include "tampilan.h"
-#include "fitur.h"
+#include "logika.h"
 
 using namespace std;
 
